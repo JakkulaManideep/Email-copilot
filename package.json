@@ -1,0 +1,22 @@
+{
+  "name": "email-copilot",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Human-style Gmail copilot with tone fingerprinting, AI-slang detection, and editable draft insertion.",
+  "workspaces": [
+    "shared",
+    "api",
+    "extension"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace api",
+    "dev:api": "npm run dev --workspace api",
+    "dev:extension": "npm run dev --workspace extension",
+    "build": "npm run build --workspaces",
+    "typecheck": "npm run build --workspace shared && npm run typecheck --workspace api && npm run typecheck --workspace extension",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

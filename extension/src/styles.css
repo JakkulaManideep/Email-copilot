@@ -1,0 +1,140 @@
+:host {
+  all: initial;
+  color: #18202f;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.ec-button {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 2147483647;
+  height: 42px;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 14px;
+  background: #1d5f4a;
+  color: white;
+  font: 600 14px/1 system-ui, sans-serif;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.ec-panel {
+  position: fixed;
+  right: 24px;
+  bottom: 76px;
+  z-index: 2147483647;
+  width: min(380px, calc(100vw - 32px));
+  max-height: min(720px, calc(100vh - 110px));
+  overflow: auto;
+  border: 1px solid #d9dee8;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 18px 54px rgba(17, 24, 39, 0.24);
+}
+
+.ec-header,
+.ec-section {
+  padding: 14px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.ec-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ec-title {
+  margin: 0;
+  font: 700 15px/1.25 system-ui, sans-serif;
+}
+
+.ec-icon-button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #d9dee8;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.ec-label {
+  display: block;
+  margin-bottom: 6px;
+  color: #4b5563;
+  font: 600 12px/1.2 system-ui, sans-serif;
+}
+
+.ec-textarea,
+.ec-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #ccd3df;
+  border-radius: 6px;
+  padding: 9px;
+  color: #111827;
+  font: 13px/1.45 system-ui, sans-serif;
+}
+
+.ec-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ec-chip,
+.ec-action {
+  border: 1px solid #ccd3df;
+  border-radius: 6px;
+  background: white;
+  padding: 8px 10px;
+  color: #1f2937;
+  font: 600 12px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.ec-chip[data-active="true"] {
+  border-color: #1d5f4a;
+  background: #e9f5ef;
+}
+
+.ec-primary {
+  width: 100%;
+  border: 0;
+  border-radius: 6px;
+  background: #1d5f4a;
+  color: white;
+  padding: 10px;
+  font: 700 13px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.ec-primary:disabled,
+.ec-action:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.ec-draft {
+  white-space: pre-wrap;
+  border: 1px solid #e2e7ef;
+  border-radius: 6px;
+  padding: 10px;
+  background: #f8fafc;
+  font: 13px/1.5 system-ui, sans-serif;
+}
+
+.ec-score {
+  display: grid;
+  gap: 6px;
+  font: 12px/1.35 system-ui, sans-serif;
+}
+
+.ec-finding {
+  border-left: 3px solid #b45309;
+  padding: 7px 8px;
+  background: #fff7ed;
+  font: 12px/1.35 system-ui, sans-serif;
+}
